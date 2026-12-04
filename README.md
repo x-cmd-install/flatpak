@@ -14,11 +14,11 @@ x install flatpak
 
 ## Code insight
 
-Total: **127,522** lines of code across **358** files in the top 5 languages.
+Total: **127,535** lines of code across **358** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 90,768 | 10,427 | 18,762 | 140 |
+| C | 90,781 | 10,427 | 18,765 | 140 |
 | Xml | 12,893 | 1,250 | 1,925 | 57 |
 | CHeader | 11,153 | 2,369 | 1,465 | 81 |
 | Sh | 6,222 | 1,256 | 2,073 | 53 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.18.6` (2026-11-24)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 5,136 · **Forks**: 539 · **Open issues**: 3,863 · **Contributors**: 285
+- **Stars**: 5,135 · **Forks**: 540 · **Open issues**: 3,864 · **Contributors**: 285
 
 ## Totals (cumulative)
 
-- **Releases**: 187 · **Merged PRs**: 1843 · **Open PRs**: 111 · **Closed issues**: 2905 · **Open issues**: 958 · **Commits**: 8858
+- **Releases**: 187 · **Merged PRs**: 1846 · **Open PRs**: 119 · **Closed issues**: 2907 · **Open issues**: 957 · **Commits**: 8861
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 19 | 17 | 7 | 18 | 41 |
-| last60d | 2026-10-03 | 2 | 49 | 39 | 11 | 38 | 117 |
-| 90d | 2026-09-03 | 5 | 77 | 41 | 18 | 46 | 164 |
-| last180d | 2026-06-05 | 9 | 148 | 53 | 48 | 61 | 366 |
-| 360d | 2025-12-07 | 21 | 245 | 62 | 129 | 86 | 545 |
-| last720d | 2024-12-12 | 25 | 376 | 68 | 274 | 179 | 801 |
+| 30d | 2026-11-04 | 2 | 22 | 24 | 8 | 18 | 0 |
+| last60d | 2026-10-05 | 2 | 52 | 48 | 11 | 37 | 0 |
+| 90d | 2026-09-05 | 5 | 80 | 50 | 20 | 44 | 0 |
+| last180d | 2026-06-07 | 9 | 150 | 61 | 50 | 60 | 0 |
+| 360d | 2025-12-09 | 21 | 247 | 70 | 131 | 83 | 0 |
+| last720d | 2024-12-14 | 25 | 379 | 76 | 275 | 178 | 804 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for flatpak lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:19:31Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:29:31Z._
