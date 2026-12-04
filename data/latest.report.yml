@@ -2,97 +2,97 @@ about:
   description: "Linux application sandboxing and distribution framework"
   license: LGPL-2.1
   homepage: https://flatpak.org
-  head: 49440b8
+  head: 7f83d9e
   archived: false
   latestVersion: "1.18.6"
   latestRelease: "1.18.6"
   latestPrerelease: "1.19.4"
-  collectedAt: 2026-12-02T23:18:56Z
+  collectedAt: 2026-12-04T02:28:59Z
 timeline:
   created: 2016-05-19
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-11-24
   lastRelease: 2026-11-24
   lastPrerelease: 2026-11-24
 popularity:
-  star: 5136
+  star: 5135
   watcher: 87
-  fork: 539
+  fork: 540
   release: 187
   contributor: 285
-  pullRequest: 3062
-  issue: 3863
+  pullRequest: 3075
+  issue: 3864
 language:
-  C: 4921102
+  C: 4921695
   Shell: 349712
   Meson: 58151
   Python: 46738
   Yacc: 46057
-totalBytes: 5421760
+totalBytes: 5422353
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 2
-    mergedPR: 19
-    openPR: 17
-    closedIssue: 7
+    mergedPR: 22
+    openPR: 24
+    closedIssue: 8
     openIssue: 18
-    commit: 41
+    commit: 0
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 2
-    mergedPR: 49
-    openPR: 39
+    mergedPR: 52
+    openPR: 48
     closedIssue: 11
-    openIssue: 38
-    commit: 117
+    openIssue: 37
+    commit: 0
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 5
-    mergedPR: 77
-    openPR: 41
-    closedIssue: 18
-    openIssue: 46
-    commit: 164
+    mergedPR: 80
+    openPR: 50
+    closedIssue: 20
+    openIssue: 44
+    commit: 0
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 9
-    mergedPR: 148
-    openPR: 53
-    closedIssue: 48
-    openIssue: 61
-    commit: 366
+    mergedPR: 150
+    openPR: 61
+    closedIssue: 50
+    openIssue: 60
+    commit: 0
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 21
-    mergedPR: 245
-    openPR: 62
-    closedIssue: 129
-    openIssue: 86
-    commit: 545
+    mergedPR: 247
+    openPR: 70
+    closedIssue: 131
+    openIssue: 83
+    commit: 0
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 25
-    mergedPR: 376
-    openPR: 68
-    closedIssue: 274
-    openIssue: 179
-    commit: 801
+    mergedPR: 379
+    openPR: 76
+    closedIssue: 275
+    openIssue: 178
+    commit: 804
 total:
   release: 187
-  mergedPR: 1843
-  openPR: 111
-  closedIssue: 2905
-  openIssue: 958
-  commit: 8858
+  mergedPR: 1846
+  openPR: 119
+  closedIssue: 2907
+  openIssue: 957
+  commit: 8861
 ---
 path: /home/runner/.x-repo/github.com/flatpak/flatpak
-collectedAt: 2026-12-02T23:19:09Z
+collectedAt: 2026-12-04T02:29:11Z
 loc:
   C:
-    code: 90768
+    code: 90781
     comments: 10427
-    blanks: 18762
+    blanks: 18765
     files: 140
   Xml:
     code: 12893
@@ -180,9 +180,9 @@ loc:
     blanks: 7
     files: 1
 total:
-  code: 127522
+  code: 127535
   comments: 15883
-  blanks: 25033
+  blanks: 25036
   files: 412
 ---
 date: "2026-11-30"
@@ -296,4 +296,4 @@ checks:
       - 'Info:   0 out of  14 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   0 out of   3 third-party GitHubAction dependencies pinned'
 ---
-{"id":456865928,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOA4eFkM4bOziI","tag_name":"1.18.6","target_commitish":"main","name":"1.18.6","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-11-24T14:10:44Z","updated_at":"2026-11-24T16:50:08Z","published_at":"2026-11-24T14:18:34Z","assets":[{"id":787483275,"node_id":"RA_kwDOA4eFkM4u8AqL","name":"flatpak-1.18.6.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"raw","state":"uploaded","size":1366064,"digest":"sha256:a822afacfc3a36196dbf7fa567f8d366114779564146903fceef0805b5147a14","download_count":1156,"created_at":"2026-11-24T14:18:33Z","updated_at":"2026-11-24T14:18:33Z"},{"id":787483225,"node_id":"RA_kwDOA4eFkM4u8ApZ","name":"flatpak-1.18.6.tar.xz.sha256sum","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"raw","state":"uploaded","size":88,"digest":"sha256:8bac535baf040be57335a65f84ffb51627a18432d89ff82491eeee54249cd111","download_count":20,"created_at":"2026-11-24T14:18:32Z","updated_at":"2026-11-24T14:18:32Z"}],"body":"Security fixes:\r\n\r\n* Prevent a compromised or malicious app/runtime/extension with extra-data\r\n  from creating setuid root files on the host system when installed\r\n  (CVE-2026-133842, [GHSA-p4mw-6jfq-r82r](https://github.com/flatpak/flatpak/security/advisories/GHSA-p4mw-6jfq-r82r); thanks to RoyalOughtness)\r\n\r\n* Prevent a compromised or malicious app from escaping the sandbox by\r\n  manipulating file descriptor passing via flatpak-portal\r\n  (CVE-2026-133845, [GHSA-5jrj-948r-2wx6](https://github.com/flatpak/flatpak/security/advisories/GHSA-5jrj-948r-2wx6); thanks to refi64)\r\n\r\nOther bug fixes:\r\n\r\n* Fix a regression in the CI release workflow now that Ubuntu 26.04\r\n  is the default","reactions":{"total_count":3,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":3,"rocket":0,"eyes":0}}
+{"id":456865928,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOA4eFkM4bOziI","tag_name":"1.18.6","target_commitish":"main","name":"1.18.6","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-11-24T14:10:44Z","updated_at":"2026-11-24T16:50:08Z","published_at":"2026-11-24T14:18:34Z","assets":[{"id":787483275,"node_id":"RA_kwDOA4eFkM4u8AqL","name":"flatpak-1.18.6.tar.xz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"raw","state":"uploaded","size":1366064,"digest":"sha256:a822afacfc3a36196dbf7fa567f8d366114779564146903fceef0805b5147a14","download_count":1219,"created_at":"2026-11-24T14:18:33Z","updated_at":"2026-11-24T14:18:33Z"},{"id":787483225,"node_id":"RA_kwDOA4eFkM4u8ApZ","name":"flatpak-1.18.6.tar.xz.sha256sum","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"raw","state":"uploaded","size":88,"digest":"sha256:8bac535baf040be57335a65f84ffb51627a18432d89ff82491eeee54249cd111","download_count":21,"created_at":"2026-11-24T14:18:32Z","updated_at":"2026-11-24T14:18:32Z"}],"body":"Security fixes:\r\n\r\n* Prevent a compromised or malicious app/runtime/extension with extra-data\r\n  from creating setuid root files on the host system when installed\r\n  (CVE-2026-133842, [GHSA-p4mw-6jfq-r82r](https://github.com/flatpak/flatpak/security/advisories/GHSA-p4mw-6jfq-r82r); thanks to RoyalOughtness)\r\n\r\n* Prevent a compromised or malicious app from escaping the sandbox by\r\n  manipulating file descriptor passing via flatpak-portal\r\n  (CVE-2026-133845, [GHSA-5jrj-948r-2wx6](https://github.com/flatpak/flatpak/security/advisories/GHSA-5jrj-948r-2wx6); thanks to refi64)\r\n\r\nOther bug fixes:\r\n\r\n* Fix a regression in the CI release workflow now that Ubuntu 26.04\r\n  is the default","reactions":{"total_count":3,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":3,"rocket":0,"eyes":0}}
