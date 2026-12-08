@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,136 · **Forks**: 540 · **Open issues**: 3,864 · **Contributors**: 285
+- **Stars**: 5,137 · **Forks**: 539 · **Open issues**: 3,865 · **Contributors**: 285
 
 ## Totals (cumulative)
 
-- **Releases**: 187 · **Merged PRs**: 1846 · **Open PRs**: 128 · **Closed issues**: 2907 · **Open issues**: 957 · **Commits**: 8861
+- **Releases**: 187 · **Merged PRs**: 1846 · **Open PRs**: 128 · **Closed issues**: 2907 · **Open issues**: 958 · **Commits**: 8861
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 20 | 28 | 8 | 17 | 0 |
-| last60d | 2026-10-07 | 2 | 52 | 56 | 11 | 35 | 0 |
-| 90d | 2026-09-07 | 5 | 79 | 59 | 19 | 43 | 0 |
-| last180d | 2026-06-09 | 8 | 146 | 70 | 50 | 60 | 0 |
-| 360d | 2025-12-11 | 21 | 246 | 79 | 131 | 83 | 0 |
-| last720d | 2024-12-16 | 25 | 379 | 85 | 272 | 178 | 800 |
+| 30d | 2026-11-08 | 2 | 17 | 28 | 6 | 17 | 30 |
+| last60d | 2026-10-09 | 2 | 51 | 56 | 10 | 35 | 109 |
+| 90d | 2026-09-09 | 5 | 78 | 59 | 18 | 44 | 165 |
+| last180d | 2026-06-11 | 8 | 143 | 70 | 50 | 61 | 351 |
+| 360d | 2025-12-13 | 21 | 245 | 79 | 131 | 83 | 541 |
+| last720d | 2024-12-18 | 25 | 379 | 85 | 272 | 179 | 800 |
 
 ## Release assets
 
@@ -71,24 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [flatpak-1.18.6.tar.xz](https://github.com/flatpak/flatpak/releases/download/1.18.6/flatpak-1.18.6.tar.xz) | 1.3 MiB | `other` |
 | [flatpak-1.18.6.tar.xz.sha256sum](https://github.com/flatpak/flatpak/releases/download/1.18.6/flatpak-1.18.6.tar.xz.sha256sum) | 88 B | `other` |
-
-## Distribution status
-
-Reported by **325** distros on [repology.org](https://repology.org/project/flatpak). **74** are ✅ on the latest upstream release, **199** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.18.6` | ✅ latest |
-| Debian 14 | `1.18.6` | ✅ latest |
-| Debian 13 | `1.16.6` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.16.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.14.6` | ⚠️ outdated |
-| Arch | `1.18.6` | ✅ latest |
-| Fedora rawhide | `1.19.4` | devel |
-| Nix unstable | `1.18.6` | ✅ latest |
-| Void | `1.18.6` | ✅ latest |
-| Alpine edge | `1.18.6` | ✅ latest |
-| openSUSE Tumbleweed | `1.18.6` | ✅ latest |
 
 ## Improve this data
 
@@ -99,4 +81,4 @@ Install metadata for flatpak lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:09:06Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:32:02Z._
