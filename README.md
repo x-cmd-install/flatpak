@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,142 · **Forks**: 540 · **Open issues**: 3,867 · **Contributors**: 285
+- **Stars**: 5,144 · **Forks**: 540 · **Open issues**: 3,867 · **Contributors**: 285
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 14 | 44 | 6 | 16 | 30 |
-| last60d | 2026-10-13 | 2 | 46 | 68 | 11 | 33 | 109 |
-| 90d | 2026-09-13 | 5 | 78 | 74 | 19 | 45 | 165 |
-| last180d | 2026-06-15 | 8 | 137 | 84 | 43 | 61 | 351 |
-| 360d | 2025-12-17 | 19 | 241 | 94 | 130 | 83 | 541 |
-| last720d | 2024-12-22 | 24 | 376 | 100 | 273 | 179 | 794 |
+| 30d | 2026-11-13 | 2 | 12 | 44 | 6 | 16 | 0 |
+| last60d | 2026-10-14 | 2 | 44 | 68 | 11 | 33 | 0 |
+| 90d | 2026-09-14 | 5 | 78 | 74 | 19 | 45 | 0 |
+| last180d | 2026-06-16 | 8 | 136 | 84 | 43 | 61 | 0 |
+| 360d | 2025-12-18 | 18 | 241 | 94 | 130 | 83 | 0 |
+| last720d | 2024-12-23 | 24 | 376 | 100 | 273 | 178 | 793 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for flatpak lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:28:27Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:55:47Z._
