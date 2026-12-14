@@ -1,3 +1,36 @@
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: flatpak
+  binname: flatpak-docs
+  visiblename: flatpak-docs
+  version: 1.18.4
+  origversion: 1:1.18.4-2
+  status: outdated
+  summary: Linux application sandboxing and distribution framework (formerly xdg-app) (documentation)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: flatpak
+  binname: flatpak
+  visiblename: flatpak
+  version: 1.18.4
+  origversion: 1:1.18.4-2
+  status: outdated
+  summary: Linux application sandboxing and distribution framework (formerly xdg-app)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: flatpak
+  binname: flatpak-docs
+  visiblename: flatpak-docs
+  version: 1.18.6
+  origversion: 1:1.18.6-1
+  status: newest
+  summary: Linux application sandboxing and distribution framework (formerly xdg-app) (documentation)
+  licenses:
+    - LGPL-2.1-or-later
 - repo: aerynos
   srcname: flatpak
   visiblename: flatpak
@@ -8,6 +41,42 @@
   licenses:
     - LGPL-2.0-or-later
     - LGPL-2.1-or-later
+- repo: apertis_v2026
+  subrepo: v2026/target
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-tests
+    - gir1.2-flatpak-1.0
+    - libflatpak-dev
+    - libflatpak-doc
+    - libflatpak0
+  visiblename: flatpak
+  version: 1.16.6
+  origversion: 1.16.6-1~deb13u3+apertis1
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - mak@debian.org
+    - smcv@debian.org
+- repo: apertis_v2026
+  subrepo: v2026-security/target
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-tests
+    - gir1.2-flatpak-1.0
+    - libflatpak-dev
+    - libflatpak-doc
+    - libflatpak0
+  visiblename: flatpak
+  version: 1.16.6
+  origversion: 1.16.6-1~deb13u4+apertis1
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - mak@debian.org
+    - smcv@debian.org
 - repo: alpine_3_23
   subrepo: community
   srcname: flatpak
@@ -684,42 +753,6 @@
     - fallback-mnt-aosc@repology
   categories:
     - admin
-- repo: apertis_v2026
-  subrepo: v2026/target
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-tests
-    - gir1.2-flatpak-1.0
-    - libflatpak-dev
-    - libflatpak-doc
-    - libflatpak0
-  visiblename: flatpak
-  version: 1.16.6
-  origversion: 1.16.6-1~deb13u3+apertis1
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - mak@debian.org
-    - smcv@debian.org
-- repo: apertis_v2026
-  subrepo: v2026-security/target
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-tests
-    - gir1.2-flatpak-1.0
-    - libflatpak-dev
-    - libflatpak-doc
-    - libflatpak0
-  visiblename: flatpak
-  version: 1.16.6
-  origversion: 1.16.6-1~deb13u4+apertis1
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - mak@debian.org
-    - smcv@debian.org
 - repo: arch
   subrepo: extra
   srcname: flatpak
@@ -757,17 +790,6 @@
 - repo: artix
   subrepo: world
   srcname: flatpak
-  binname: flatpak-docs
-  visiblename: flatpak-docs
-  version: 1.18.6
-  origversion: 1:1.18.6-1
-  status: newest
-  summary: Linux application sandboxing and distribution framework (formerly xdg-app) (documentation)
-  licenses:
-    - LGPL-2.1-or-later
-- repo: artix
-  subrepo: world
-  srcname: flatpak
   binname: flatpak
   visiblename: flatpak
   version: 1.18.6
@@ -776,15 +798,26 @@
   summary: Linux application sandboxing and distribution framework (formerly xdg-app)
   licenses:
     - LGPL-2.1-or-later
-- repo: chimera
-  subrepo: main
+- repo: artix
+  subrepo: world
+  srcname: flatpak
+  binname: flatpak-docs
+  visiblename: flatpak-docs
+  version: 1.18.6
+  origversion: 1:1.18.6-1
+  status: newest
+  summary: Linux application sandboxing and distribution framework (formerly xdg-app) (documentation)
+  licenses:
+    - LGPL-2.1-or-later
+- repo: manjaro_testing
+  subrepo: extra
   srcname: flatpak
   binname: flatpak
   visiblename: flatpak
   version: 1.18.6
-  origversion: 1.18.6-r0
+  origversion: 1:1.18.6-1
   status: newest
-  summary: Linux application sandboxing and distribution framework
+  summary: Linux application sandboxing and distribution framework (formerly xdg-app)
   licenses:
     - LGPL-2.1-or-later
 - repo: centos_stream_10
@@ -854,6 +887,17 @@
     - LGPL-2.1-or-later
   categories:
     - Unspecified
+- repo: chimera
+  subrepo: main
+  srcname: flatpak
+  binname: flatpak
+  visiblename: flatpak
+  version: 1.18.6
+  origversion: 1.18.6-r0
+  status: newest
+  summary: Linux application sandboxing and distribution framework
+  licenses:
+    - LGPL-2.1-or-later
 - repo: chimera
   subrepo: main
   srcname: flatpak
@@ -984,26 +1028,6 @@
   categories:
     - misc
 - repo: debian_13
-  subrepo: trixie/main
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-tests
-    - gir1.2-flatpak-1.0
-    - libflatpak-dev
-    - libflatpak-doc
-    - libflatpak0
-  visiblename: flatpak
-  version: 1.16.6
-  origversion: 1.16.6-1~deb13u3
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - mak@debian.org
-    - smcv@debian.org
-  categories:
-    - misc
-- repo: debian_13
   subrepo: trixie-security/main
   srcname: flatpak
   binnames:
@@ -1016,6 +1040,26 @@
   visiblename: flatpak
   version: 1.16.6
   origversion: 1.16.6-1~deb13u4
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - mak@debian.org
+    - smcv@debian.org
+  categories:
+    - misc
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-tests
+    - gir1.2-flatpak-1.0
+    - libflatpak-dev
+    - libflatpak-doc
+    - libflatpak0
+  visiblename: flatpak
+  version: 1.16.6
+  origversion: 1.16.6-1~deb13u3
   status: outdated
   maintainers:
     - pkg-utopia-maintainers@lists.alioth.debian.org
@@ -1152,25 +1196,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-devel
-    - flatpak-libs
-    - flatpak-selinux
-    - flatpak-session-helper
-    - flatpak-tests
-  visiblename: flatpak
-  version: 1.18.6
-  origversion: 1.18.6-1.fc44
-  status: newest
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: release
   srcname: flatpak
   binnames:
@@ -1189,8 +1214,8 @@
     - LGPL-2.1-or-later
   categories:
     - Unspecified
-- repo: fedora_45
-  subrepo: release
+- repo: fedora_44
+  subrepo: updates
   srcname: flatpak
   binnames:
     - flatpak
@@ -1200,9 +1225,9 @@
     - flatpak-session-helper
     - flatpak-tests
   visiblename: flatpak
-  version: 1.19.0^really1.18.4
-  origversion: 1.19.0^really1.18.4-1.fc45
-  status: legacy
+  version: 1.18.6
+  origversion: 1.18.6-1.fc44
+  status: newest
   summary: Application deployment framework for desktop apps
   licenses:
     - LGPL-2.1-or-later
@@ -1222,6 +1247,25 @@
   version: 1.19.0^really1.18.6
   origversion: 1.19.0^really1.18.6-1.fc45
   status: outdated
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-devel
+    - flatpak-libs
+    - flatpak-selinux
+    - flatpak-session-helper
+    - flatpak-tests
+  visiblename: flatpak
+  version: 1.19.0^really1.18.4
+  origversion: 1.19.0^really1.18.4-1.fc45
+  status: legacy
   summary: Application deployment framework for desktop apps
   licenses:
     - LGPL-2.1-or-later
@@ -1351,26 +1395,6 @@
   categories:
     - sys-apps
 - repo: mageia_10
-  subrepo: core/release
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - libflatpak-devel
-    - libflatpak0
-    - libflatpak-gir1.0
-    - flatpak-selinux
-    - flatpak-session-helper
-    - flatpak-tests
-  visiblename: flatpak
-  version: 1.16.6
-  origversion: 1.16.6-1.mga10
-  status: outdated
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - System/Packaging
-- repo: mageia_10
   subrepo: core/updates
   srcname: flatpak
   binnames:
@@ -1430,6 +1454,26 @@
     - LGPLv2+
   categories:
     - System/Packaging
+- repo: mageia_10
+  subrepo: core/release
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - libflatpak-devel
+    - libflatpak0
+    - libflatpak-gir1.0
+    - flatpak-selinux
+    - flatpak-session-helper
+    - flatpak-tests
+  visiblename: flatpak
+  version: 1.16.6
+  origversion: 1.16.6-1.mga10
+  status: outdated
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - System/Packaging
 - repo: mageia_cauldron
   subrepo: core/release
   srcname: flatpak
@@ -1450,29 +1494,7 @@
     - LGPLv2+
   categories:
     - System/Packaging
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: flatpak
-  binname: flatpak-docs
-  visiblename: flatpak-docs
-  version: 1.18.4
-  origversion: 1:1.18.4-2
-  status: outdated
-  summary: Linux application sandboxing and distribution framework (formerly xdg-app) (documentation)
-  licenses:
-    - LGPL-2.1-or-later
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: flatpak
-  binname: flatpak
-  visiblename: flatpak
-  version: 1.18.4
-  origversion: 1:1.18.4-2
-  status: outdated
-  summary: Linux application sandboxing and distribution framework (formerly xdg-app)
-  licenses:
-    - LGPL-2.1-or-later
-- repo: manjaro_testing
+- repo: manjaro_unstable
   subrepo: extra
   srcname: flatpak
   binname: flatpak-docs
@@ -1481,17 +1503,6 @@
   origversion: 1:1.18.6-1
   status: newest
   summary: Linux application sandboxing and distribution framework (formerly xdg-app) (documentation)
-  licenses:
-    - LGPL-2.1-or-later
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: flatpak
-  binname: flatpak
-  visiblename: flatpak
-  version: 1.18.6
-  origversion: 1:1.18.6-1
-  status: newest
-  summary: Linux application sandboxing and distribution framework (formerly xdg-app)
   licenses:
     - LGPL-2.1-or-later
 - repo: manjaro_unstable
@@ -1503,17 +1514,6 @@
   origversion: 1:1.18.6-1
   status: newest
   summary: Linux application sandboxing and distribution framework (formerly xdg-app)
-  licenses:
-    - LGPL-2.1-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: flatpak
-  binname: flatpak-docs
-  visiblename: flatpak-docs
-  version: 1.18.6
-  origversion: 1:1.18.6-1
-  status: newest
-  summary: Linux application sandboxing and distribution framework (formerly xdg-app) (documentation)
   licenses:
     - LGPL-2.1-or-later
 - repo: nix_stable_25_11
@@ -1539,26 +1539,6 @@
     - luckshiba@protonmail.com
   licenses:
     - LGPL-2.1-or-later
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-tests
-    - gir1.2-flatpak-1.0
-    - libflatpak-dev
-    - libflatpak-doc
-    - libflatpak0
-  visiblename: flatpak
-  version: 1.16.6
-  origversion: 1.16.6-1~deb13u4
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - mak@debian.org
-    - smcv@debian.org
-  categories:
-    - misc
 - repo: nix_stable_26_11
   srcname: flatpak
   visiblename: flatpak
@@ -1702,6 +1682,26 @@
     - LGPL-2.1-or-later
   categories:
     - System/Packages
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-tests
+    - gir1.2-flatpak-1.0
+    - libflatpak-dev
+    - libflatpak-doc
+    - libflatpak0
+  visiblename: flatpak
+  version: 1.16.6
+  origversion: 1.16.6-1~deb13u4
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - mak@debian.org
+    - smcv@debian.org
+  categories:
+    - misc
 - repo: pisi_main
   subrepo: main
   srcname: hardware/virtualization/flatpak
@@ -1717,9 +1717,9 @@
 - repo: pld
   srcname: flatpak
   visiblename: flatpak
-  version: 1.18.4
-  origversion: 1.18.4-1
-  status: outdated
+  version: 1.18.6
+  origversion: 1.18.6-1
+  status: newest
 - repo: pureos_landing
   subrepo: landing/main
   srcname: flatpak
@@ -1898,7 +1898,7 @@
     - libflatpak0
   visiblename: flatpak
   version: 1.16.6
-  origversion: 1.16.6-1~deb13u3tails1
+  origversion: 1.16.6-1~deb13u4tails1
   status: outdated
   maintainers:
     - pkg-utopia-maintainers@lists.alioth.debian.org
@@ -1917,7 +1917,7 @@
     - libflatpak0
   visiblename: flatpak
   version: 1.16.6
-  origversion: 1.16.6-1~deb13u3tails1
+  origversion: 1.16.6-1~deb13u4tails1
   status: outdated
   maintainers:
     - pkg-utopia-maintainers@lists.alioth.debian.org
@@ -2018,7 +2018,7 @@
   version: 1.18.6
   origversion: 1.18.6-1
   status: newest
-  summary: ALinux application sandboxing and distribution framework (formerly xdg-app)
+  summary: Linux application sandboxing and distribution framework (formerly xdg-app)
   maintainers:
     - wonkru-dev@proton.me
 - repo: wikidata
@@ -2030,15 +2030,128 @@
   summary: system for distributing desktop applications on Linux
   licenses:
     - GNU Lesser General Public License, version 2.1 or later
-- repo: pclinuxos
+- repo: centos_7
+  subrepo: updates
   srcname: flatpak
   visiblename: flatpak
-  version: 1.16.1
-  origversion: 1.16.1-4pclos2026
+  version: 1.0.9
+  origversion: 1.0.9-11.el7_9
   status: outdated
   summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
   categories:
-    - System/Configuration/Packaging
+    - Unspecified
+  vulnerable: true
+- repo: centos_7
+  subrepo: updates
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.0.9
+  origversion: 1.0.9-12.el7_9
+  status: outdated
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.8.5
+  origversion: 1.8.5-5.el8_5
+  status: legacy
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_7
+  subrepo: updates
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.0.9
+  origversion: 1.0.9-13.el7_9
+  status: outdated
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.6.2
+  origversion: 1.6.2-6.el8_3
+  status: legacy
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_7
+  subrepo: os
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.0.9
+  origversion: 1.0.9-9.el7_7
+  status: outdated
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.8.5
+  origversion: 1.8.5-3.el8
+  status: legacy
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.8.5
+  origversion: 1.8.5-4.el8_4
+  status: legacy
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: apertis_v2025
+  subrepo: v2025/target
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-tests
+    - gir1.2-flatpak-1.0
+    - libflatpak-dev
+    - libflatpak-doc
+    - libflatpak0
+  visiblename: flatpak
+  version: 1.14.10
+  origversion: 1.14.10-1~deb12u2+apertis1
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - mak@debian.org
+    - smcv@debian.org
   vulnerable: true
 - repo: eurolinux_8
   subrepo: appstream
@@ -2066,47 +2179,27 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: pardus_21
-  subrepo: main
+- repo: eurolinux_9
+  subrepo: appstream
   srcname: flatpak
   binnames:
     - flatpak
+    - flatpak-devel
+    - flatpak-libs
+    - flatpak-selinux
+    - flatpak-session-helper
     - flatpak-tests
-    - gir1.2-flatpak-1.0
-    - libflatpak-dev
-    - libflatpak-doc
-    - libflatpak0
+    - flatpak-debuginfo
+    - flatpak-debugsource
   visiblename: flatpak
-  version: 1.10.8
-  origversion: 1.10.8-0+deb11u2
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - mak@debian.org
-    - smcv@debian.org
+  version: 1.10.5
+  origversion: 1.10.5-1.el9
+  status: legacy
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
   categories:
-    - misc
-  vulnerable: true
-- repo: pardus_21
-  subrepo: updates/main
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-tests
-    - gir1.2-flatpak-1.0
-    - libflatpak-dev
-    - libflatpak-doc
-    - libflatpak0
-  visiblename: flatpak
-  version: 1.10.8
-  origversion: 1.10.8-0+deb11u3
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - mak@debian.org
-    - smcv@debian.org
-  categories:
-    - misc
+    - Unspecified
   vulnerable: true
 - repo: almalinux_8
   subrepo: AppStream
@@ -2153,26 +2246,20 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: endlessos_master
-  subrepo: endless
+- repo: almalinux_8
+  subrepo: AppStream
   srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-tests
-    - gir1.2-flatpak-1.0
-    - libflatpak-dev
-    - libflatpak-doc
-    - libflatpak0
   visiblename: flatpak
-  version: 1.14.6+dev12.787caf9
-  origversion: 1.14.6+dev12.787caf9-1
+  version: 1.12.9
+  origversion: 1.12.9-12.el8_10
   status: outdated
+  summary: Application deployment framework for desktop apps
   maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - mak@debian.org
-    - smcv@debian.org
+    - packager@almalinux.org
+  licenses:
+    - LGPLv2+
   categories:
-    - main
+    - Unspecified
   vulnerable: true
 - repo: almalinux_8
   subrepo: AppStream
@@ -2204,19 +2291,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.12.9
-  origversion: 1.12.9-1.el8_10
-  status: outdated
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: almalinux_8
   subrepo: AppStream
   srcname: flatpak
@@ -2227,45 +2301,6 @@
   summary: Application deployment framework for desktop apps
   maintainers:
     - packager@almalinux.org
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.12.9
-  origversion: 1.12.9-3.el8_10
-  status: outdated
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.6.2
-  origversion: 1.6.2-4.el8
-  status: legacy
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.6.2
-  origversion: 1.6.2-5.el8_3
-  status: legacy
-  summary: Application deployment framework for desktop apps
   licenses:
     - LGPLv2+
   categories:
@@ -2334,6 +2369,43 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: almalinux_9
+  subrepo: AppStream
+  srcname: flatpak
+  binnames:
+    - flatpak-debugsource
+    - flatpak-debuginfo
+    - flatpak-tests
+    - flatpak-session-helper
+    - flatpak-selinux
+    - flatpak-libs
+    - flatpak-devel
+    - flatpak
+  visiblename: flatpak
+  version: 1.12.9
+  origversion: 1.12.9-6.el9_9.8
+  status: outdated
+  summary: Application deployment framework for desktop apps
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_7
+  subrepo: updates
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.0.9
+  origversion: 1.0.9-10.el7_9
+  status: outdated
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: alpine_3_18
   subrepo: community
   srcname: flatpak
@@ -2389,19 +2461,6 @@
     - aklitzing@gmail.com
   licenses:
     - LGPL-2.1-or-later
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.6.2
-  origversion: 1.6.2-6.el8_3
-  status: legacy
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: alpine_3_18
   subrepo: community
@@ -2542,39 +2601,6 @@
     - aklitzing@gmail.com
   licenses:
     - LGPL-2.1-or-later
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: flatpak
-  binname: flatpak-lang
-  visiblename: flatpak-lang
-  version: 1.14.10
-  origversion: 1.14.10-r0
-  status: outdated
-  summary: Languages for package flatpak
-  maintainers:
-    - aklitzing@gmail.com
-  licenses:
-    - LGPL-2.1-or-later
-  vulnerable: true
-- repo: apertis_v2025
-  subrepo: v2025/target
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-tests
-    - gir1.2-flatpak-1.0
-    - libflatpak-dev
-    - libflatpak-doc
-    - libflatpak0
-  visiblename: flatpak
-  version: 1.14.10
-  origversion: 1.14.10-1~deb12u2+apertis1
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - mak@debian.org
-    - smcv@debian.org
   vulnerable: true
 - repo: alpine_3_19
   subrepo: community
@@ -2823,6 +2849,20 @@
   origversion: 1.14.10-r0
   status: outdated
   summary: Application deployment framework for desktop apps (gdm config)
+  maintainers:
+    - aklitzing@gmail.com
+  licenses:
+    - LGPL-2.1-or-later
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: flatpak
+  binname: flatpak-lang
+  visiblename: flatpak-lang
+  version: 1.14.10
+  origversion: 1.14.10-r0
+  status: outdated
+  summary: Languages for package flatpak
   maintainers:
     - aklitzing@gmail.com
   licenses:
@@ -3215,6 +3255,18 @@
   srcname: flatpak
   visiblename: flatpak
   version: 1.0.9
+  origversion: 1.0.9-10.amzn2.0.9
+  status: outdated
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.0.9
   origversion: 1.0.9-10.amzn2
   status: outdated
   summary: Application deployment framework for desktop apps
@@ -3254,32 +3306,6 @@
     - mak@debian.org
     - smcv@debian.org
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.8.5
-  origversion: 1.8.5-3.el8
-  status: legacy
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.8.5
-  origversion: 1.8.5-4.el8_4
-  status: legacy
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: apertis_v2027
   subrepo: v2027dev1/target
   srcname: flatpak
@@ -3298,84 +3324,6 @@
     - pkg-utopia-maintainers@lists.alioth.debian.org
     - mak@debian.org
     - smcv@debian.org
-  vulnerable: true
-- repo: centos_7
-  subrepo: os
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.0.9
-  origversion: 1.0.9-9.el7_7
-  status: outdated
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_7
-  subrepo: updates
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.0.9
-  origversion: 1.0.9-10.el7_9
-  status: outdated
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_7
-  subrepo: updates
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.0.9
-  origversion: 1.0.9-11.el7_9
-  status: outdated
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_7
-  subrepo: updates
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.0.9
-  origversion: 1.0.9-12.el7_9
-  status: outdated
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_7
-  subrepo: updates
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.0.9
-  origversion: 1.0.9-13.el7_9
-  status: outdated
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.8.5
-  origversion: 1.8.5-5.el8_5
-  status: legacy
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: centos_8
   subrepo: AppStream
@@ -3402,6 +3350,19 @@
   summary: Application deployment framework for desktop apps
   maintainers:
     - bugs@centos.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.12.9
+  origversion: 1.12.9-1.el8_10
+  status: outdated
+  summary: Application deployment framework for desktop apps
   licenses:
     - LGPLv2+
   categories:
@@ -3620,6 +3581,19 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.12.9
+  origversion: 1.12.9-3.el8_10
+  status: outdated
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: centos_stream_9
   subrepo: AppStream
   srcname: flatpak
@@ -3740,27 +3714,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: endlessos_4_0
-  subrepo: endless
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-tests
-    - gir1.2-flatpak-1.0
-    - libflatpak-dev
-    - libflatpak-doc
-    - libflatpak0
-  visiblename: flatpak
-  version: 1.10.8+dev33.c70e972
-  origversion: 1.10.8+dev33.c70e972-0
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - mak@debian.org
-    - smcv@debian.org
-  categories:
-    - main
-  vulnerable: true
 - repo: chromebrew
   srcname: flatpak
   visiblename: flatpak
@@ -3781,6 +3734,21 @@
   summary: Linux application sandboxing and distribution framework (formerly xdg-app)
   maintainers:
     - tbier@posteo.de
+  vulnerable: true
+- repo: rocky_8
+  subrepo: AppStream
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.12.9
+  origversion: 1.12.9-7.el8_10
+  status: outdated
+  summary: Application deployment framework for desktop apps
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
@@ -3803,6 +3771,28 @@
   categories:
     - misc
   vulnerable: true
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-devel
+    - flatpak-libs
+    - flatpak-selinux
+    - flatpak-session-helper
+    - flatpak-tests
+    - flatpak-debuginfo
+    - flatpak-debugsource
+  visiblename: flatpak
+  version: 1.12.7
+  origversion: 1.12.7-2.el9
+  status: legacy
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: debian_11
   subrepo: bullseye-security/main
   srcname: flatpak
@@ -3824,8 +3814,34 @@
   categories:
     - misc
   vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.6.2
+  origversion: 1.6.2-4.el8
+  status: legacy
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.6.2
+  origversion: 1.6.2-5.el8_3
+  status: legacy
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: debian_12
-  subrepo: bookworm/main
+  subrepo: bookworm-security/main
   srcname: flatpak
   binnames:
     - flatpak
@@ -3846,7 +3862,7 @@
     - misc
   vulnerable: true
 - repo: debian_12
-  subrepo: bookworm-security/main
+  subrepo: bookworm/main
   srcname: flatpak
   binnames:
     - flatpak
@@ -3908,27 +3924,47 @@
   categories:
     - misc
   vulnerable: true
-- repo: eurolinux_9
-  subrepo: appstream
+- repo: endlessos_4_0
+  subrepo: endless
   srcname: flatpak
   binnames:
     - flatpak
-    - flatpak-devel
-    - flatpak-libs
-    - flatpak-selinux
-    - flatpak-session-helper
     - flatpak-tests
-    - flatpak-debuginfo
-    - flatpak-debugsource
+    - gir1.2-flatpak-1.0
+    - libflatpak-dev
+    - libflatpak-doc
+    - libflatpak0
   visiblename: flatpak
-  version: 1.10.5
-  origversion: 1.10.5-1.el9
-  status: legacy
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
+  version: 1.10.8+dev33.c70e972
+  origversion: 1.10.8+dev33.c70e972-0
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - mak@debian.org
+    - smcv@debian.org
   categories:
-    - Unspecified
+    - main
+  vulnerable: true
+- repo: endlessos_master
+  subrepo: endless
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-tests
+    - gir1.2-flatpak-1.0
+    - libflatpak-dev
+    - libflatpak-doc
+    - libflatpak0
+  visiblename: flatpak
+  version: 1.14.6+dev12.787caf9
+  origversion: 1.14.6+dev12.787caf9-1
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - mak@debian.org
+    - smcv@debian.org
+  categories:
+    - main
   vulnerable: true
 - repo: eurolinux_9
   subrepo: appstream
@@ -3967,28 +4003,6 @@
   visiblename: flatpak
   version: 1.12.5
   origversion: 1.12.5-2.el9_0
-  status: legacy
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-devel
-    - flatpak-libs
-    - flatpak-selinux
-    - flatpak-session-helper
-    - flatpak-tests
-    - flatpak-debuginfo
-    - flatpak-debugsource
-  visiblename: flatpak
-  version: 1.12.7
-  origversion: 1.12.7-2.el9
   status: legacy
   summary: Application deployment framework for desktop apps
   licenses:
@@ -4107,28 +4121,6 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_40
-  subrepo: release
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-devel
-    - flatpak-libs
-    - flatpak-selinux
-    - flatpak-session-helper
-    - flatpak-tests
-    - flatpak-debuginfo
-    - flatpak-debugsource
-  visiblename: flatpak
-  version: 1.15.6
-  origversion: 1.15.6-3.fc40
-  status: legacy
-  summary: Application deployment framework for desktop apps
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_40
   subrepo: updates
   srcname: flatpak
   binnames:
@@ -4150,7 +4142,7 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_41
+- repo: fedora_40
   subrepo: release
   srcname: flatpak
   binnames:
@@ -4160,9 +4152,11 @@
     - flatpak-selinux
     - flatpak-session-helper
     - flatpak-tests
+    - flatpak-debuginfo
+    - flatpak-debugsource
   visiblename: flatpak
-  version: 1.15.10
-  origversion: 1.15.10-1.fc41
+  version: 1.15.6
+  origversion: 1.15.6-3.fc40
   status: legacy
   summary: Application deployment framework for desktop apps
   licenses:
@@ -4184,6 +4178,26 @@
   version: 1.16.1
   origversion: 1.16.1-1.fc41
   status: outdated
+  summary: Application deployment framework for desktop apps
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_41
+  subrepo: release
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-devel
+    - flatpak-libs
+    - flatpak-selinux
+    - flatpak-session-helper
+    - flatpak-tests
+  visiblename: flatpak
+  version: 1.15.10
+  origversion: 1.15.10-1.fc41
+  status: legacy
   summary: Application deployment framework for desktop apps
   licenses:
     - LGPL-2.1-or-later
@@ -4317,6 +4331,27 @@
     - getchoo@tuta.io
   licenses:
     - LGPL-2.1-or-later
+  vulnerable: true
+- repo: pardus_21
+  subrepo: main
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-tests
+    - gir1.2-flatpak-1.0
+    - libflatpak-dev
+    - libflatpak-doc
+    - libflatpak0
+  visiblename: flatpak
+  version: 1.10.8
+  origversion: 1.10.8-0+deb11u2
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - mak@debian.org
+    - smcv@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: openeuler_20_03_lts_sp3
   srcname: flatpak
@@ -4453,26 +4488,6 @@
     - Unspecified
   vulnerable: true
 - repo: openmandriva_6_0
-  subrepo: main/release
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - lib64flatpak-devel
-    - lib64flatpak0
-    - lib64flatpak-gir1.0
-  visiblename: flatpak
-  version: 1.16.0
-  origversion: 1.16.0-2
-  status: legacy
-  summary: Application deployment framework for desktop apps
-  maintainers:
-    - angrypenguinpoland@gmail.com
-  licenses:
-    - LGPLv2+
-  categories:
-    - System/Base
-  vulnerable: true
-- repo: openmandriva_6_0
   subrepo: main/updates
   srcname: flatpak
   binnames:
@@ -4484,6 +4499,26 @@
   version: 1.16.1
   origversion: 1.16.1-1
   status: outdated
+  summary: Application deployment framework for desktop apps
+  maintainers:
+    - angrypenguinpoland@gmail.com
+  licenses:
+    - LGPLv2+
+  categories:
+    - System/Base
+  vulnerable: true
+- repo: openmandriva_6_0
+  subrepo: main/release
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - lib64flatpak-devel
+    - lib64flatpak0
+    - lib64flatpak-gir1.0
+  visiblename: flatpak
+  version: 1.16.0
+  origversion: 1.16.0-2
+  status: legacy
   summary: Application deployment framework for desktop apps
   maintainers:
     - angrypenguinpoland@gmail.com
@@ -4558,6 +4593,19 @@
     - System/Packages
   vulnerable: true
 - repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.14.6
+  origversion: 1.14.6-150600.1.2
+  status: legacy
+  summary: OSTree based application bundles management
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - System/Packages
+  vulnerable: true
+- repo: opensuse_leap_15_6
   subrepo: updates/sle
   srcname: flatpak
   visiblename: flatpak
@@ -4583,18 +4631,36 @@
   categories:
     - System/Packages
   vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
+- repo: pardus_21
+  subrepo: updates/main
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-tests
+    - gir1.2-flatpak-1.0
+    - libflatpak-dev
+    - libflatpak-doc
+    - libflatpak0
+  visiblename: flatpak
+  version: 1.10.8
+  origversion: 1.10.8-0+deb11u3
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
+    - mak@debian.org
+    - smcv@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: pclinuxos
   srcname: flatpak
   visiblename: flatpak
-  version: 1.14.6
-  origversion: 1.14.6-150600.1.2
-  status: legacy
-  summary: OSTree based application bundles management
-  licenses:
-    - LGPL-2.1-or-later
+  version: 1.16.1
+  origversion: 1.16.1-4pclos2026
+  status: outdated
+  summary: Application deployment framework for desktop apps
   categories:
-    - System/Packages
+    - System/Configuration/Packaging
   vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
@@ -4688,6 +4754,21 @@
   srcname: flatpak
   visiblename: flatpak
   version: 1.12.9
+  origversion: 1.12.9-12.el8_10
+  status: outdated
+  summary: Application deployment framework for desktop apps
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: rocky_8
+  subrepo: AppStream
+  srcname: flatpak
+  visiblename: flatpak
+  version: 1.12.9
   origversion: 1.12.9-3.el8_10
   status: outdated
   summary: Application deployment framework for desktop apps
@@ -4718,21 +4799,6 @@
   srcname: flatpak
   visiblename: flatpak
   version: 1.12.9
-  origversion: 1.12.9-7.el8_10
-  status: outdated
-  summary: Application deployment framework for desktop apps
-  maintainers:
-    - infrastructure@rockylinux.org
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: rocky_8
-  subrepo: AppStream
-  srcname: flatpak
-  visiblename: flatpak
-  version: 1.12.9
   origversion: 1.12.9-9.el8_10
   status: outdated
   summary: Application deployment framework for desktop apps
@@ -4742,27 +4808,6 @@
     - LGPLv2+
   categories:
     - Unspecified
-  vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-tests
-    - gir1.2-flatpak-1.0
-    - libflatpak-dev
-    - libflatpak-doc
-    - libflatpak0
-  visiblename: flatpak
-  version: 0.11.3
-  origversion: 0.11.3-3
-  status: legacy
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - mak@debian.org
-    - smcv@debian.org
-  categories:
-    - universe/misc
   vulnerable: true
 - repo: rocky_9
   subrepo: AppStream
@@ -4812,6 +4857,30 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: rocky_9
+  subrepo: AppStream
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-devel
+    - flatpak-libs
+    - flatpak-selinux
+    - flatpak-session-helper
+    - flatpak-tests
+    - flatpak-debuginfo
+    - flatpak-debugsource
+  visiblename: flatpak
+  version: 1.12.9
+  origversion: 1.12.9-6.el9_9.8
+  status: outdated
+  summary: Application deployment framework for desktop apps
+  maintainers:
+    - releng@rockylinux.org
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: slackbuilds
   srcname: desktop/flatpak
   visiblename: desktop/flatpak
@@ -4844,8 +4913,8 @@
   categories:
     - universe/misc
   vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal/universe
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
   srcname: flatpak
   binnames:
     - flatpak
@@ -4855,8 +4924,8 @@
     - libflatpak-doc
     - libflatpak0
   visiblename: flatpak
-  version: 1.6.3
-  origversion: 1.6.3-1
+  version: 0.11.3
+  origversion: 0.11.3-3
   status: legacy
   maintainers:
     - pkg-utopia-maintainers@lists.alioth.debian.org
@@ -4881,6 +4950,27 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - mak@debian.org
+    - smcv@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-tests
+    - gir1.2-flatpak-1.0
+    - libflatpak-dev
+    - libflatpak-doc
+    - libflatpak0
+  visiblename: flatpak
+  version: 1.6.3
+  origversion: 1.6.3-1
+  status: legacy
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
     - mak@debian.org
     - smcv@debian.org
   categories:
@@ -4929,27 +5019,6 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: flatpak
-  binnames:
-    - flatpak
-    - flatpak-tests
-    - gir1.2-flatpak-1.0
-    - libflatpak-dev
-    - libflatpak-doc
-    - libflatpak0
-  visiblename: flatpak
-  version: 1.14.6
-  origversion: 1.14.6-1
-  status: outdated
-  maintainers:
-    - pkg-utopia-maintainers@lists.alioth.debian.org
-    - mak@debian.org
-    - smcv@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_24_04
   subrepo: noble-updates/universe
   srcname: flatpak
   binnames:
@@ -4965,6 +5034,27 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - mak@debian.org
+    - smcv@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: flatpak
+  binnames:
+    - flatpak
+    - flatpak-tests
+    - gir1.2-flatpak-1.0
+    - libflatpak-dev
+    - libflatpak-doc
+    - libflatpak0
+  visiblename: flatpak
+  version: 1.14.6
+  origversion: 1.14.6-1
+  status: outdated
+  maintainers:
+    - pkg-utopia-maintainers@lists.alioth.debian.org
     - mak@debian.org
     - smcv@debian.org
   categories:
