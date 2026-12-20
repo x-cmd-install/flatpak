@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 187 · **Merged PRs**: 1846 · **Open PRs**: 144 · **Closed issues**: 2910 · **Open issues**: 958 · **Commits**: 8861
+- **Releases**: 187 · **Merged PRs**: 1846 · **Open PRs**: 145 · **Closed issues**: 2910 · **Open issues**: 958 · **Commits**: 8861
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 9 | 44 | 5 | 14 | 17 |
-| last60d | 2026-10-20 | 2 | 31 | 54 | 10 | 30 | 93 |
-| 90d | 2026-09-20 | 5 | 73 | 75 | 16 | 44 | 160 |
-| last180d | 2026-06-22 | 8 | 130 | 85 | 42 | 62 | 333 |
-| 360d | 2025-12-24 | 18 | 240 | 95 | 127 | 84 | 540 |
-| last720d | 2024-12-29 | 24 | 376 | 101 | 273 | 177 | 793 |
+| 30d | 2026-11-20 | 2 | 9 | 45 | 5 | 14 | 17 |
+| last60d | 2026-10-21 | 2 | 31 | 55 | 10 | 28 | 93 |
+| 90d | 2026-09-21 | 5 | 66 | 75 | 16 | 43 | 160 |
+| last180d | 2026-06-23 | 8 | 129 | 86 | 42 | 62 | 333 |
+| 360d | 2025-12-25 | 18 | 240 | 96 | 126 | 84 | 540 |
+| last720d | 2024-12-30 | 24 | 376 | 102 | 273 | 177 | 793 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for flatpak lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:08:26Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:00:49Z._
