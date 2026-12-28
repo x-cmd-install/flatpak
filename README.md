@@ -24,16 +24,6 @@ Total: **127,535** lines of code across **358** files in the top 5 languages.
 | Sh | 6,222 | 1,256 | 2,073 | 53 |
 | Meson | 2,136 | 83 | 214 | 27 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.4 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (2/10) — Found 5/23 approved changesets -- score normalized to 2
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## Source
 
 - **Upstream**: <https://github.com/flatpak/flatpak>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,158 · **Forks**: 542 · **Open issues**: 3,869 · **Contributors**: 285
+- **Stars**: 5,159 · **Forks**: 542 · **Open issues**: 3,870 · **Contributors**: 285
 
 ## Totals (cumulative)
 
-- **Releases**: 187 · **Merged PRs**: 1846 · **Open PRs**: 146 · **Closed issues**: 2910 · **Open issues**: 959 · **Commits**: 8861
+- **Releases**: 187 · **Merged PRs**: 1846 · **Open PRs**: 146 · **Closed issues**: 2910 · **Open issues**: 960 · **Commits**: 8861
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 4 | 42 | 3 | 10 | 9 |
-| last60d | 2026-10-28 | 2 | 25 | 54 | 9 | 25 | 48 |
-| 90d | 2026-09-28 | 4 | 57 | 76 | 14 | 42 | 138 |
-| last180d | 2026-06-30 | 8 | 127 | 87 | 40 | 61 | 308 |
-| 360d | 2026-01-01 | 18 | 239 | 97 | 122 | 84 | 540 |
-| last720d | 2025-01-06 | 24 | 374 | 103 | 268 | 178 | 792 |
+| 30d | 2026-11-28 | 0 | 4 | 42 | 3 | 10 | 0 |
+| last60d | 2026-10-29 | 2 | 25 | 54 | 9 | 26 | 44 |
+| 90d | 2026-09-29 | 2 | 54 | 76 | 14 | 43 | 121 |
+| last180d | 2026-07-01 | 8 | 127 | 87 | 40 | 62 | 248 |
+| 360d | 2026-01-02 | 18 | 237 | 97 | 122 | 85 | 535 |
+| last720d | 2025-01-07 | 24 | 373 | 103 | 266 | 179 | 790 |
 
 ## Release assets
 
@@ -81,4 +71,4 @@ Install metadata for flatpak lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:45:38Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:30:20Z._

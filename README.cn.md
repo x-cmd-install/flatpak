@@ -24,16 +24,6 @@ x install flatpak
 | Sh | 6,222 | 1,256 | 2,073 | 53 |
 | Meson | 2,136 | 83 | 214 | 27 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **6.4 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (2/10) — Found 5/23 approved changesets -- score normalized to 2
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/flatpak/flatpak>
@@ -48,22 +38,22 @@ x install flatpak
 
 ## 流行度
 
-- **Star**: 5,158 · **Fork**: 542 · **开放 issue**: 3,869 · **贡献者**: 285
+- **Star**: 5,159 · **Fork**: 542 · **开放 issue**: 3,870 · **贡献者**: 285
 
 ## 累计统计
 
-- **发布数**: 187 · **已合并 PR**: 1846 · **开放 PR**: 146 · **已关闭 issue**: 2910 · **开放 issue**: 959 · **提交数**: 8861
+- **发布数**: 187 · **已合并 PR**: 1846 · **开放 PR**: 146 · **已关闭 issue**: 2910 · **开放 issue**: 960 · **提交数**: 8861
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 4 | 42 | 3 | 10 | 9 |
-| last60d | 2026-10-28 | 2 | 25 | 54 | 9 | 25 | 48 |
-| 90d | 2026-09-28 | 4 | 57 | 76 | 14 | 42 | 138 |
-| last180d | 2026-06-30 | 8 | 127 | 87 | 40 | 61 | 308 |
-| 360d | 2026-01-01 | 18 | 239 | 97 | 122 | 84 | 540 |
-| last720d | 2025-01-06 | 24 | 374 | 103 | 268 | 178 | 792 |
+| 30d | 2026-11-28 | 0 | 4 | 42 | 3 | 10 | 0 |
+| last60d | 2026-10-29 | 2 | 25 | 54 | 9 | 26 | 44 |
+| 90d | 2026-09-29 | 2 | 54 | 76 | 14 | 43 | 121 |
+| last180d | 2026-07-01 | 8 | 127 | 87 | 40 | 62 | 248 |
+| 360d | 2026-01-02 | 18 | 237 | 97 | 122 | 85 | 535 |
+| last720d | 2025-01-07 | 24 | 373 | 103 | 266 | 179 | 790 |
 
 ## Release 资产
 
@@ -81,4 +71,4 @@ flatpak 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:45:39Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:30:20Z._
