@@ -38,22 +38,22 @@ Total: **127,535** lines of code across **358** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,159 · **Forks**: 542 · **Open issues**: 3,870 · **Contributors**: 285
+- **Stars**: 5,161 · **Forks**: 543 · **Open issues**: 3,871 · **Contributors**: 285
 
 ## Totals (cumulative)
 
-- **Releases**: 187 · **Merged PRs**: 1846 · **Open PRs**: 146 · **Closed issues**: 2910 · **Open issues**: 960 · **Commits**: 8861
+- **Releases**: 187 · **Merged PRs**: 1846 · **Open PRs**: 149 · **Closed issues**: 2911 · **Open issues**: 960 · **Commits**: 8861
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 4 | 42 | 3 | 10 | 0 |
-| last60d | 2026-10-29 | 2 | 25 | 54 | 9 | 26 | 44 |
-| 90d | 2026-09-29 | 2 | 54 | 76 | 14 | 43 | 121 |
-| last180d | 2026-07-01 | 8 | 127 | 87 | 40 | 62 | 248 |
-| 360d | 2026-01-02 | 18 | 237 | 97 | 122 | 85 | 535 |
-| last720d | 2025-01-07 | 24 | 373 | 103 | 266 | 179 | 790 |
+| 30d | 2026-11-29 | 0 | 4 | 42 | 4 | 9 | 0 |
+| last60d | 2026-10-30 | 2 | 24 | 57 | 10 | 26 | 44 |
+| 90d | 2026-09-30 | 2 | 53 | 79 | 15 | 43 | 121 |
+| last180d | 2026-07-02 | 8 | 126 | 90 | 41 | 62 | 248 |
+| 360d | 2026-01-03 | 18 | 237 | 100 | 122 | 85 | 535 |
+| last720d | 2025-01-08 | 24 | 372 | 106 | 267 | 179 | 790 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for flatpak lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:30:20Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:49:11Z._
