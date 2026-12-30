@@ -24,6 +24,16 @@ Total: **127,535** lines of code across **358** files in the top 5 languages.
 | Sh | 6,222 | 1,256 | 2,073 | 53 |
 | Meson | 2,136 | 83 | 214 | 27 |
 
+## OpenSSF Scorecard
+
+Overall score: **6.4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (2/10) — Found 5/23 approved changesets -- score normalized to 2
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/flatpak/flatpak>
@@ -38,22 +48,22 @@ Total: **127,535** lines of code across **358** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,161 · **Forks**: 543 · **Open issues**: 3,871 · **Contributors**: 285
+- **Stars**: 5,161 · **Forks**: 544 · **Open issues**: 3,873 · **Contributors**: 285
 
 ## Totals (cumulative)
 
-- **Releases**: 187 · **Merged PRs**: 1846 · **Open PRs**: 149 · **Closed issues**: 2911 · **Open issues**: 960 · **Commits**: 8861
+- **Releases**: 187 · **Merged PRs**: 1846 · **Open PRs**: 150 · **Closed issues**: 2911 · **Open issues**: 962 · **Commits**: 8861
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 4 | 42 | 4 | 9 | 0 |
-| last60d | 2026-10-30 | 2 | 24 | 57 | 10 | 26 | 44 |
-| 90d | 2026-09-30 | 2 | 53 | 79 | 15 | 43 | 121 |
-| last180d | 2026-07-02 | 8 | 126 | 90 | 41 | 62 | 248 |
-| 360d | 2026-01-03 | 18 | 237 | 100 | 122 | 85 | 535 |
-| last720d | 2025-01-08 | 24 | 372 | 106 | 267 | 179 | 790 |
+| 30d | 2026-11-30 | 0 | 4 | 43 | 4 | 9 | 0 |
+| last60d | 2026-10-31 | 2 | 22 | 58 | 10 | 28 | 44 |
+| 90d | 2026-10-01 | 2 | 52 | 80 | 15 | 45 | 121 |
+| last180d | 2026-07-03 | 8 | 125 | 91 | 41 | 64 | 248 |
+| 360d | 2026-01-04 | 18 | 237 | 101 | 121 | 87 | 535 |
+| last720d | 2025-01-09 | 24 | 368 | 107 | 267 | 181 | 790 |
 
 ## Release assets
 
@@ -71,4 +81,4 @@ Install metadata for flatpak lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:49:11Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:33:49Z._

@@ -24,6 +24,16 @@ x install flatpak
 | Sh | 6,222 | 1,256 | 2,073 | 53 |
 | Meson | 2,136 | 83 | 214 | 27 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **6.4 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (2/10) — Found 5/23 approved changesets -- score normalized to 2
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/flatpak/flatpak>
@@ -38,22 +48,22 @@ x install flatpak
 
 ## 流行度
 
-- **Star**: 5,161 · **Fork**: 543 · **开放 issue**: 3,871 · **贡献者**: 285
+- **Star**: 5,161 · **Fork**: 544 · **开放 issue**: 3,873 · **贡献者**: 285
 
 ## 累计统计
 
-- **发布数**: 187 · **已合并 PR**: 1846 · **开放 PR**: 149 · **已关闭 issue**: 2911 · **开放 issue**: 960 · **提交数**: 8861
+- **发布数**: 187 · **已合并 PR**: 1846 · **开放 PR**: 150 · **已关闭 issue**: 2911 · **开放 issue**: 962 · **提交数**: 8861
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 4 | 42 | 4 | 9 | 0 |
-| last60d | 2026-10-30 | 2 | 24 | 57 | 10 | 26 | 44 |
-| 90d | 2026-09-30 | 2 | 53 | 79 | 15 | 43 | 121 |
-| last180d | 2026-07-02 | 8 | 126 | 90 | 41 | 62 | 248 |
-| 360d | 2026-01-03 | 18 | 237 | 100 | 122 | 85 | 535 |
-| last720d | 2025-01-08 | 24 | 372 | 106 | 267 | 179 | 790 |
+| 30d | 2026-11-30 | 0 | 4 | 43 | 4 | 9 | 0 |
+| last60d | 2026-10-31 | 2 | 22 | 58 | 10 | 28 | 44 |
+| 90d | 2026-10-01 | 2 | 52 | 80 | 15 | 45 | 121 |
+| last180d | 2026-07-03 | 8 | 125 | 91 | 41 | 64 | 248 |
+| 360d | 2026-01-04 | 18 | 237 | 101 | 121 | 87 | 535 |
+| last720d | 2025-01-09 | 24 | 368 | 107 | 267 | 181 | 790 |
 
 ## Release 资产
 
@@ -71,4 +81,4 @@ flatpak 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:49:12Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:33:50Z._
